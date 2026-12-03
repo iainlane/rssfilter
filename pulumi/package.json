@@ -2,7 +2,7 @@
   "name": "lambda-rssfilter",
   "main": "src/index.ts",
   "engines": {
-    "node": "24.22.3"
+    "node": "24.23.0"
   },
   "private": true,
   "workspaces": [
@@ -38,5 +38,5 @@
     "pino-pretty": "13.2.0",
     "readable-stream": "4.8.0"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.25.1"
 }

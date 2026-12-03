@@ -1,12 +1,12 @@
 {
   "devDependencies": {
-    "wrangler": "4.169.0"
+    "wrangler": "4.169.1"
   },
   "engines": {
-    "node": "24.22.3"
+    "node": "24.23.0"
   },
   "name": "workers-rssfilter",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.25.1",
   "private": true,
   "scripts": {
     "build": "wrangler deploy --dry-run",
