@@ -2,7 +2,7 @@
   "name": "lambda-rssfilter",
   "main": "src/index.ts",
   "engines": {
-    "node": "24.23.0"
+    "node": "24.24.0"
   },
   "private": true,
   "workspaces": [
@@ -28,7 +28,7 @@
   "dependencies": {
     "@pulumi/aws": "7.55.0",
     "@pulumi/aws-native": "1.86.0",
-    "@pulumi/cloudflare": "6.24.0",
+    "@pulumi/cloudflare": "6.25.0",
     "@pulumi/pulumi": "3.279.0",
     "@root/walk": "1.1.0",
     "archiver": "8.0.0",
