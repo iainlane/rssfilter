@@ -62,7 +62,7 @@ jobs:
         with:
           configurationFile: .github/renovate-config.json5
           # renovate: datasource=docker depName=ghcr.io/renovatebot/renovate
-          renovate-version: 45.25.3@sha256:46f9ee693b7dddb57e3587998ad9897b0101a494787a0a5d5bfc6e305e91bd18
+          renovate-version: 45.28.2@sha256:c46dd5843d01f6ea1f24373b6b74d8215f36008c725c0cac4490503935692c94
           token: ${{ steps.generate-token.outputs.token }}
         env:
           LOG_LEVEL:
