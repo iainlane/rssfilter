@@ -6,7 +6,7 @@
     "node": "24.24.0"
   },
   "name": "workers-rssfilter",
-  "packageManager": "pnpm@12.28.0",
+  "packageManager": "pnpm@12.29.0",
   "private": true,
   "scripts": {
     "build": "wrangler deploy --dry-run",
