@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@pulumi/aws':
-        specifier: 7.56.0
-        version: 7.56.0(ts-node@10.9.2(@types/node@24.19.5)(typescript@6.0.3))(typescript@6.0.3)
+        specifier: 7.57.0
+        version: 7.57.0(ts-node@10.9.2(@types/node@24.19.5)(typescript@6.0.3))(typescript@6.0.3)
       '@pulumi/aws-native':
         specifier: 1.89.0
         version: 1.89.0(ts-node@10.9.2(@types/node@24.19.5)(typescript@6.0.3))(typescript@6.0.3)
@@ -554,8 +554,8 @@ packages:
   '@pulumi/aws-native@1.89.0':
     resolution: {integrity: sha512-zdV2wTbFJCUZr7WCpVkRhQ1dDQ3Zza/HMRwxDd85nD2J2k143k/1Q+F3svh4NLEYj9SysX19LR8Vq5h6X8WDhg==}
 
-  '@pulumi/aws@7.56.0':
-    resolution: {integrity: sha512-0JsVslEueltfw1iHX2FwotXu6oztixQj8Ohg0aWuDL4xrTOlM2fBz5YCh5BRGBQXy1cTZ0kuiUykxAGxkmpG+w==}
+  '@pulumi/aws@7.57.0':
+    resolution: {integrity: sha512-dx+I+yLmU0sQuw+w4oe941skOHNeNa7WgU0UXWMuSmeUPMePlfHM/09MNC+VdsbDUGBfQyMYOLyCmqT3H5U8TA==}
 
   '@pulumi/cloudflare@6.25.0':
     resolution: {integrity: sha512-5hhE7GqskZD0gXAPpFehRDiJlFE6DBhjrb2b2YdpUEPtt2hsOgITtWG5qg4CpX6UNcqkyjyZCumbgQ0REngtZw==}
@@ -1902,7 +1902,7 @@ snapshots:
       - ts-node
       - typescript
 
-  '@pulumi/aws@7.56.0(ts-node@10.9.2(@types/node@24.19.5)(typescript@6.0.3))(typescript@6.0.3)':
+  '@pulumi/aws@7.57.0(ts-node@10.9.2(@types/node@24.19.5)(typescript@6.0.3))(typescript@6.0.3)':
     dependencies:
       '@pulumi/pulumi': 3.280.0(ts-node@10.9.2(@types/node@24.19.5)(typescript@6.0.3))(typescript@6.0.3)
       mime: 2.6.0

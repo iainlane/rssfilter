@@ -26,7 +26,7 @@
     "typescript-eslint": "8.76.0"
   },
   "dependencies": {
-    "@pulumi/aws": "7.56.0",
+    "@pulumi/aws": "7.57.0",
     "@pulumi/aws-native": "1.89.0",
     "@pulumi/cloudflare": "6.25.0",
     "@pulumi/pulumi": "3.280.0",
