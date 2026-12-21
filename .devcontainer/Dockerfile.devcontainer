@@ -2,7 +2,7 @@ FROM ghcr.io/iainlane/dotfiles-rust-tools:git-24a7c0cfa3e9b909f954a85dd0b4163f60
 
 FROM public.ecr.aws/aws-cli/aws-cli:2.44.5@sha256:ac9e777bb646806860458cb4f10d89301e3208f3c0e8d44dc20fc47af12d0835 AS aws-cli
 
-FROM pulumi/pulumi-base:3.281.0@sha256:70d8edf99ba2c6a7418bd4d2576d78511692163393c2e15dbd77ca277bb5480c AS pulumi
+FROM pulumi/pulumi-base:3.282.0@sha256:faf6d565d75e9aa8c95f67994b01b1760e1e5a7482a3bf84a983067d525ad012 AS pulumi
 
 FROM mcr.microsoft.com/devcontainers/rust:2.1.7-1@sha256:b7d424781c0e8b5b2897f0c57cb69a15675cc2bbd260be24dce6e0672914830e
 
