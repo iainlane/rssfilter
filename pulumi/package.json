@@ -38,5 +38,5 @@
     "pino-pretty": "13.2.0",
     "readable-stream": "4.8.0"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.30.1"
 }
