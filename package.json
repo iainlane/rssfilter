@@ -3,7 +3,7 @@
     "wrangler": "4.176.0"
   },
   "engines": {
-    "node": "24.24.0"
+    "node": "26.15.1"
   },
   "name": "workers-rssfilter",
   "packageManager": "pnpm@12.30.1",
