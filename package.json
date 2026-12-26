@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "wrangler": "4.176.0"
+    "wrangler": "4.177.0"
   },
   "engines": {
     "node": "26.15.1"
