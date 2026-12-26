@@ -195,8 +195,8 @@ importers:
         specifier: 6.25.0
         version: 6.25.0(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))(typescript@6.0.3)
       '@pulumi/pulumi':
-        specifier: 3.282.0
-        version: 3.282.0(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))(typescript@6.0.3)
+        specifier: 3.283.0
+        version: 3.283.0(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))(typescript@6.0.3)
       '@root/walk':
         specifier: 1.1.0
         version: 1.1.0
@@ -268,8 +268,8 @@ importers:
         specifier: 1.89.0
         version: 1.89.0(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))(typescript@6.0.3)
       '@pulumi/pulumi':
-        specifier: 3.282.0
-        version: 3.282.0(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))(typescript@6.0.3)
+        specifier: 3.283.0
+        version: 3.283.0(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))(typescript@6.0.3)
     devDependencies:
       '@types/node':
         specifier: 26.6.12
@@ -560,8 +560,8 @@ packages:
   '@pulumi/cloudflare@6.25.0':
     resolution: {integrity: sha512-5hhE7GqskZD0gXAPpFehRDiJlFE6DBhjrb2b2YdpUEPtt2hsOgITtWG5qg4CpX6UNcqkyjyZCumbgQ0REngtZw==}
 
-  '@pulumi/pulumi@3.282.0':
-    resolution: {integrity: sha512-RE9CYuOLB7dcOL5qxHf2Ji8+xPp5DMfF7hGCSiZG29IVysYRij0fGzbmjqGf2Ckf4ZkTaknEgRzB81ErOAWI2Q==}
+  '@pulumi/pulumi@3.283.0':
+    resolution: {integrity: sha512-AZZvc4MjSS2YoMpROdXl8nt5qYaFzZ39IMLMXMD5srLivckuS2LgQUIysgfqDs1t1scgtDRHGaAjLfvt3ZslXw==}
     engines: {node: '>=22'}
     peerDependencies:
       ts-node: '>= 7.0.1 < 12'
@@ -1894,7 +1894,7 @@ snapshots:
 
   '@pulumi/aws-native@1.89.0(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))(typescript@6.0.3)':
     dependencies:
-      '@pulumi/pulumi': 3.282.0(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))(typescript@6.0.3)
+      '@pulumi/pulumi': 3.283.0(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))(typescript@6.0.3)
     transitivePeerDependencies:
       - supports-color
       - ts-node
@@ -1902,7 +1902,7 @@ snapshots:
 
   '@pulumi/aws@7.58.0(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))(typescript@6.0.3)':
     dependencies:
-      '@pulumi/pulumi': 3.282.0(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))(typescript@6.0.3)
+      '@pulumi/pulumi': 3.283.0(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))(typescript@6.0.3)
       mime: 2.6.0
     transitivePeerDependencies:
       - supports-color
@@ -1911,13 +1911,13 @@ snapshots:
 
   '@pulumi/cloudflare@6.25.0(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))(typescript@6.0.3)':
     dependencies:
-      '@pulumi/pulumi': 3.282.0(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))(typescript@6.0.3)
+      '@pulumi/pulumi': 3.283.0(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))(typescript@6.0.3)
     transitivePeerDependencies:
       - supports-color
       - ts-node
       - typescript
 
-  '@pulumi/pulumi@3.282.0(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))(typescript@6.0.3)':
+  '@pulumi/pulumi@3.283.0(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3))(typescript@6.0.3)':
     dependencies:
       '@grpc/grpc-js': 1.14.7
       '@logdna/tail-file': 2.2.0

@@ -8,6 +8,6 @@
   },
   "dependencies": {
     "@pulumi/aws-native": "1.89.0",
-    "@pulumi/pulumi": "3.282.0"
+    "@pulumi/pulumi": "3.283.0"
   }
 }
