@@ -7,7 +7,7 @@ version.workspace = true
 testing = ["derive_builder"]
 
 [dependencies]
-async-trait = "=0.1.92"
+async-trait = "=0.1.95"
 bytes = "=1.12.2"
 # Core dependencies used by both WASM and non-WASM
 env_logger = "=0.11.13"
