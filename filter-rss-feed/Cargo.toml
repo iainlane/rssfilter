@@ -7,7 +7,7 @@ version.workspace = true
 testing = ["derive_builder"]
 
 [dependencies]
-async-trait = "=0.1.95"
+async-trait = "=0.1.96"
 bytes = "=1.12.2"
 # Core dependencies used by both WASM and non-WASM
 env_logger = "=0.11.13"
@@ -17,7 +17,7 @@ log = "=0.4.35"
 regex = "=1.13.2"
 rss = "=2.1.2"
 rssfilter-telemetry = { path = "../rssfilter-telemetry" }
-thiserror = "=2.0.27"
+thiserror = "=2.0.30"
 tracing = "=0.1.45"
 worker = { version = "=0.10.0", features = ["http"] }
 
@@ -25,14 +25,14 @@ derive_builder = { version = "=0.20.2", optional = true }
 
 # WASM-specific dependencies (minimal reqwest features)
 [target.'cfg(target_arch = "wasm32")'.dependencies]
-reqwest = { version = "=0.13.5", default-features = false, features = [
+reqwest = { version = "=0.13.6", default-features = false, features = [
   "json",
 ] }
 wasm-bindgen = "=0.2.132"
 
 # Non-WASM dependencies (full reqwest features including compression and networking)
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
-reqwest = { version = "=0.13.5", default-features = false, features = [
+reqwest = { version = "=0.13.6", default-features = false, features = [
   "json",
   "http2",
   "rustls",
